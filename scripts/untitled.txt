@@ -1,0 +1,21 @@
+Scripts folder
+
+Eventually
+
+scripts/
+
+load_model.py
+
+generate.py
+
+evaluate.py
+
+resume_generation.py
+
+gpu_utils.py
+
+metrics.py
+
+Not now.
+
+Later.
